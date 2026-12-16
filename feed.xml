@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Blog Tecnológico 1.º DAW — Lenguajes de Marcas</title>
+    <link>https://rodrisuarez11.github.io/practica-rss/</link>
+    <description>Actualidad, guías y recursos sobre desarrollo web, lenguajes de marcas y estándares abiertos para 1.º de DAW.</description>
+
+    <item>
+      <title>Novedades y documentación oficial de desarrollo web en MDN</title>
+      <link>https://developer.mozilla.org/es/docs/Web</link>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Guía de referencia actualizada sobre HTML5, CSS moderno, JavaScript y estándares web publicada por Mozilla Developer Network.</description>
+      <guid>https://developer.mozilla.org/es/docs/Web</guid>
+    </item>
+
+    <item>
+      <title>Introducción a XML y su uso en la sindicación de contenidos</title>
+      <link>https://developer.mozilla.org/es/docs/Web/XML/XML_introduction</link>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0100</pubDate>
+      <description>Explicación clara de la sintaxis del lenguaje de marcado extensible XML y cómo estructura los datos en canales RSS y Atom.</description>
+      <guid>https://developer.mozilla.org/es/docs/Web/XML/XML_introduction</guid>
+    </item>
+  </channel>
+</rss>
